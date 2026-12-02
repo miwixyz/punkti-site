@@ -121,6 +121,13 @@ h3 { font-size: 1.15rem; letter-spacing: -0.02em; line-height: 1.2; }
 .tick li { position: relative; padding-left: 28px; }
 .tick li::before { content: ""; position: absolute; left: 4px; top: 0.68em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
 
+/* Starter */
+.st-grid { margin: 0; padding: 4px 0; list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px 8px; }
+.st-tile { display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-2); text-align: center; }
+.st-ico { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center;
+  background: rgba(255,255,255,0.08); border: 0.5px solid rgba(255,255,255,0.2); }
+.st-ico svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; color: var(--ink); }
+
 .limits { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 56px; }
 .limits .core { min-height: 190px; }
 .limits p { margin: 12px 0 0; font-size: 15px; color: var(--ink-2); }
